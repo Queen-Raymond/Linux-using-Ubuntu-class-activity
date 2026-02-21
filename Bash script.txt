@@ -1,0 +1,81 @@
+queen@DESKTOP-13AFGDQ:~$ pwd
+/home/queen
+queen@DESKTOP-13AFGDQ:~$ ls
+Goods.sh  cluster.sh  games.sh  slot
+queen@DESKTOP-13AFGDQ:~$ ls -1
+Goods.sh
+cluster.sh
+games.sh
+slot
+queen@DESKTOP-13AFGDQ:~$ cd FILEPATH/
+-bash: cd: FILEPATH/: No such file or directory
+queen@DESKTOP-13AFGDQ:~$ cd slot/
+queen@DESKTOP-13AFGDQ:~/slot$ cd ..
+queen@DESKTOP-13AFGDQ:~$ mkdir Grades
+queen@DESKTOP-13AFGDQ:~$ touch GPA.txt
+queen@DESKTOP-13AFGDQ:~$ ls
+GPA.txt  Goods.sh  Grades  cluster.sh  games.sh  slot
+queen@DESKTOP-13AFGDQ:~$ cp GPA.txt ../
+cp: cannot create regular file '../GPA.txt': Permission denied
+queen@DESKTOP-13AFGDQ:~$ cp GPA.txt
+cp: missing destination file operand after 'GPA.txt'
+Try 'cp --help' for more information.
+queen@DESKTOP-13AFGDQ:~$ cp GPA.txt Grades/
+queen@DESKTOP-13AFGDQ:~$ rm -rf Grades
+queen@DESKTOP-13AFGDQ:~$ mv GPA.txt GPA2.txt
+queen@DESKTOP-13AFGDQ:~$ ls
+GPA2.txt  Goods.sh  cluster.sh  games.sh  slot
+queen@DESKTOP-13AFGDQ:~$ sudo apt update
+[sudo] password for queen:
+
+queen@DESKTOP-13AFGDQ:~$ sudo apt install hisat2
+
+queen@DESKTOP-13AFGDQ:~$ hisat2
+
+queen@DESKTOP-13AFGDQ:~$ nano test.sh
+queen@DESKTOP-13AFGDQ:~$ bash test.sh
+test.sh: line 2: unexpected EOF while looking for matching `"'
+queen@DESKTOP-13AFGDQ:~$ nano labresults.sh
+queen@DESKTOP-13AFGDQ:~$ bash labresults.sh
+labresults.sh: line 2: cd: GPA: No such file or directory
+queen@DESKTOP-13AFGDQ:~$ pwd
+/home/queen
+queen@DESKTOP-13AFGDQ:~$ ls
+GPA2.txt  Goods.sh  cluster.sh  games.sh  lab1  lab1.sh.save  lab1.txt  labresults.sh  slot  test.sh  text.sh
+queen@DESKTOP-13AFGDQ:~$ bash GPA2.sh
+bash: GPA2.sh: No such file or directory
+queen@DESKTOP-13AFGDQ:~$ nano labresult.sh
+queen@DESKTOP-13AFGDQ:~$ bash GPA2.sh
+bash: GPA2.sh: No such file or directory
+queen@DESKTOP-13AFGDQ:~$ ls
+GPA2.txt  Goods.sh  cluster.sh  games.sh  lab1  lab1.sh.save  lab1.txt  labresult.sh  labresults.sh  slot  test.sh  text.sh
+queen@DESKTOP-13AFGDQ:~$ bash labresults.sh
+labresults.sh: line 2: cd: GPA: No such file or directory
+mkdir: cannot create directory ‘lab1’: File exists
+queen@DESKTOP-13AFGDQ:~$ nano labresult.sh
+queen@DESKTOP-13AFGDQ:~$ bash labresult.sh
+queen@DESKTOP-13AFGDQ:~$ ls
+GPA2.txt  GPA_folder  Goods.sh  cluster.sh  games.sh  lab1  lab1.sh.save  lab1.txt  labresult.sh  labresults.sh  slot  test.sh  text.sh
+queen@DESKTOP-13AFGDQ:~$ cd GPA_folder
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ ls -l
+total 0
+-rw-r--r-- 1 queen queen 0 Feb 20 21:34 results.txt
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ nano labresult.sh
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ ls
+results.txt
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ nano results.sh
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ pwd
+/home/queen/GPA_folder
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ ls
+results.txt
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ cd labresult
+-bash: cd: labresult: No such file or directory
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ cd /home/queen
+queen@DESKTOP-13AFGDQ:~$ ls
+GPA2.txt  GPA_folder  Goods.sh  cluster.sh  games.sh  lab1  lab1.sh.save  lab1.txt  labresult.sh  labresults.sh  slot  test.sh  text.sh
+queen@DESKTOP-13AFGDQ:~$ cd GPA_folder
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ ls
+results.txt
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ /home/queen/results.txt
+-bash: /home/queen/results.txt: No such file or directory
+queen@DESKTOP-13AFGDQ:~/GPA_folder$ /home/queen/
